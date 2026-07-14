@@ -1,0 +1,6 @@
+{
+  "name": "智能备件预测与采购建议平台",
+  "description": "基于德勤数字化咨询方案设计的AI智能备件需求预测、智能库存匹配、采购建议自动生成与设备生命周期成本分析平台",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
